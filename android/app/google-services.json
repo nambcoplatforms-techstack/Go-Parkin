@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1043429245983",
+    "project_id": "go-parkin-prod",
+    "storage_bucket": "go-parkin-prod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043429245983:android:526cfda8831fb20aea412a",
+        "android_client_info": {
+          "package_name": "com.goparkin.go_parkin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043429245983-neockon7ohnfkn7t7sdhs540qgr3lrin.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrHLpvfJ4oURF5adg_B4Xgk37SlrPTuSA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043429245983-neockon7ohnfkn7t7sdhs540qgr3lrin.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
